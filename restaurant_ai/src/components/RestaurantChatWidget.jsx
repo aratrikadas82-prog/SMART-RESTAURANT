@@ -3,7 +3,7 @@ import { Send, MessageCircle, X, RotateCcw } from 'lucide-react';
 import './RestaurantChatWidget.css';
 
 const RestaurantChatWidget = ({ 
-  apiEndpoint = 'http://localhost:8000/api/chat',
+  apiEndpoint = 'http://3.87.143.73/api/chat',
   position = 'bottom-right',
   primaryColor = '#4F46E5'
 }) => {
