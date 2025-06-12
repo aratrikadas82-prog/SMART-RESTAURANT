@@ -1,0 +1,1353 @@
+[
+    {
+      "item_id": 1,
+      "item": "Margherita Pizza",
+      "description": "Classic Neapolitan pizza topped with tomato sauce, mozzarella cheese, and fresh basil.",
+      "major_ingredients": [
+        "Pizza dough",
+        "Tomato sauce",
+        "Mozzarella",
+        "Basil",
+        "Olive oil"
+      ],
+      "nutritional_profile": {
+        "calories": 270,
+        "protein": 12,
+        "carbs": 33,
+        "fat": 10
+      },
+      "calories": 270,
+      "protein": 12,
+      "carbs": 33,
+      "fat": 10,
+      "images": [
+        "https://i0.wp.com/cookingitalians.com/wp-content/uploads/2024/11/Margherita-Pizza.jpg?resize=300%2C171&ssl=1"
+      ],
+      "price": 12,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 2,
+      "item": "Lasagna",
+      "description": "Layered pasta with rich meat sauce, béchamel, and melted cheese.",
+      "major_ingredients": [
+        "Lasagna noodles",
+        "Ground beef",
+        "Tomato sauce",
+        "Ricotta",
+        "Mozzarella",
+        "Parmesan"
+      ],
+      "nutritional_profile": {
+        "calories": 350,
+        "protein": 20,
+        "carbs": 32,
+        "fat": 16
+      },
+      "calories": 350,
+      "protein": 20,
+      "carbs": 32,
+      "fat": 16,
+      "images": [
+        "https://i0.wp.com/cookingitalians.com/wp-content/uploads/2024/11/Lasagna-alla-Bolognese.jpg?resize=300%2C171&ssl=1"
+      ],
+      "price": 14,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 3,
+      "item": "The Godmother",
+      "description": "Italian sub with genoa salami, prosciutto, mortadella, capicola, ham, provolone, and Italian dressing.",
+      "major_ingredients": [
+        "Salami",
+        "Prosciutto",
+        "Mortadella",
+        "Capicola",
+        "Ham",
+        "Provolone",
+        "Italian roll"
+      ],
+      "nutritional_profile": {
+        "calories": 530,
+        "protein": 18,
+        "carbs": 38,
+        "fat": 32
+      },
+      "calories": 530,
+      "protein": 18,
+      "carbs": 38,
+      "fat": 32,
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0697/9728/2057/files/godmother_300x300.png?v=1726047526"
+      ],
+      "price": 15,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 4,
+      "item": "Spaghetti Carbonara",
+      "description": "Spaghetti tossed with pancetta, eggs, Parmesan, and black pepper.",
+      "major_ingredients": [
+        "Spaghetti",
+        "Pancetta",
+        "Eggs",
+        "Parmesan",
+        "Black pepper"
+      ],
+      "nutritional_profile": {
+        "calories": 420,
+        "protein": 17,
+        "carbs": 55,
+        "fat": 15
+      },
+      "calories": 420,
+      "protein": 17,
+      "carbs": 55,
+      "fat": 15,
+      "images": [
+        "https://img.chefkoch-cdn.de/rezepte/1298241234947062/bilder/1590571/crop-300x200/carbonara-wie-bei-der-mamma-in-rom.jpg"
+      ],
+      "price": 13,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 5,
+      "item": "Risotto alla Milanese",
+      "description": "Creamy risotto flavored with saffron and Parmesan cheese.",
+      "major_ingredients": [
+        "Arborio rice",
+        "Saffron",
+        "Parmesan",
+        "Butter",
+        "Onion",
+        "White wine"
+      ],
+      "nutritional_profile": {
+        "calories": 380,
+        "protein": 10,
+        "carbs": 60,
+        "fat": 12
+      },
+      "calories": 380,
+      "protein": 10,
+      "carbs": 60,
+      "fat": 12,
+      "images": [
+        "https://images.weserv.nl/?url=www.sipandfeast.com/wp-content/uploads/2023/02/risotto-alla-milanese-recipe-5.jpg&w=300"
+      ],
+      "price": 16,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 6,
+      "item": "Osso Buco",
+      "description": "Braised veal shanks cooked with vegetables, white wine, and broth.",
+      "major_ingredients": [
+        "Veal shanks",
+        "Carrots",
+        "Celery",
+        "Onion",
+        "White wine",
+        "Broth"
+      ],
+      "nutritional_profile": {
+        "calories": 540,
+        "protein": 38,
+        "carbs": 14,
+        "fat": 36
+      },
+      "calories": 540,
+      "protein": 38,
+      "carbs": 14,
+      "fat": 36,
+      "images": [
+        "https://images.weserv.nl/?url=www.sipandfeast.com/wp-content/uploads/2023/02/osso-buco-recipe-7.jpg&w=300"
+      ],
+      "price": 24,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 7,
+      "item": "Pasta alla Norma",
+      "description": "Sicilian pasta with tomato sauce, fried eggplant, ricotta salata, and basil.",
+      "major_ingredients": [
+        "Pasta",
+        "Eggplant",
+        "Tomato sauce",
+        "Ricotta salata",
+        "Basil"
+      ],
+      "nutritional_profile": {
+        "calories": 410,
+        "protein": 13,
+        "carbs": 60,
+        "fat": 13
+      },
+      "calories": 410,
+      "protein": 13,
+      "carbs": 60,
+      "fat": 13,
+      "images": [
+        "https://images.weserv.nl/?url=www.sipandfeast.com/wp-content/uploads/2023/07/pasta-alla-norma-recipe-5.jpg&w=300%22,%20%20%20%22width%22:%20300,"
+      ],
+      "price": 13,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 8,
+      "item": "Fettuccine Alfredo",
+      "description": "Fettuccine pasta in a creamy Parmesan and butter sauce.",
+      "major_ingredients": [
+        "Fettuccine",
+        "Butter",
+        "Parmesan",
+        "Cream"
+      ],
+      "nutritional_profile": {
+        "calories": 480,
+        "protein": 14,
+        "carbs": 52,
+        "fat": 24
+      },
+      "calories": 480,
+      "protein": 14,
+      "carbs": 52,
+      "fat": 24,
+      "images": [
+        "https://images.weserv.nl/?url=www.sipandfeast.com/wp-content/uploads/2021/11/fettuccine-alfredo-recipe-3.jpg&w=300"
+      ],
+      "price": 14,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 9,
+      "item": "Tiramisu",
+      "description": "Classic Italian dessert made with layers of coffee-soaked ladyfingers, mascarpone cheese, and cocoa.",
+      "major_ingredients": [
+        "Ladyfingers",
+        "Mascarpone",
+        "Eggs",
+        "Coffee",
+        "Cocoa powder"
+      ],
+      "nutritional_profile": {
+        "calories": 320,
+        "protein": 6,
+        "carbs": 41,
+        "fat": 14
+      },
+      "calories": 320,
+      "protein": 6,
+      "carbs": 41,
+      "fat": 14,
+      "images": [
+        "https://images.weserv.nl/?url=www.sipandfeast.com/wp-content/uploads/2022/12/tiramisu-recipe-9.jpg&w=300"
+      ],
+      "price": 8,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 10,
+      "item": "Arancini",
+      "description": "Sicilian rice balls stuffed with ragù, peas, and mozzarella, then fried.",
+      "major_ingredients": [
+        "Rice",
+        "Mozzarella",
+        "Ragù",
+        "Peas",
+        "Breadcrumbs"
+      ],
+      "nutritional_profile": {
+        "calories": 280,
+        "protein": 8,
+        "carbs": 35,
+        "fat": 12
+      },
+      "calories": 280,
+      "protein": 8,
+      "carbs": 35,
+      "fat": 12,
+      "images": [
+        "https://images.weserv.nl/?url=www.sipandfeast.com/wp-content/uploads/2023/03/arancini-recipe-9.jpg&w=300"
+      ],
+      "price": 7,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 11,
+      "item": "Parmigiana di Melanzane",
+      "description": "Baked eggplant slices layered with tomato sauce and cheese.",
+      "major_ingredients": [
+        "Eggplant",
+        "Tomato sauce",
+        "Mozzarella",
+        "Parmesan",
+        "Basil"
+      ],
+      "nutritional_profile": {
+        "calories": 310,
+        "protein": 10,
+        "carbs": 28,
+        "fat": 18
+      },
+      "calories": 310,
+      "protein": 10,
+      "carbs": 28,
+      "fat": 18,
+      "images": [
+        "https://images.weserv.nl/?url=www.sipandfeast.com/wp-content/uploads/2020/05/eggplant-parmigiana-Sicilian-recipe-2.jpg&w=300"
+      ],
+      "price": 12,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 12,
+      "item": "Polenta",
+      "description": "Creamy cornmeal porridge, often served with cheese or ragù.",
+      "major_ingredients": [
+        "Cornmeal",
+        "Water",
+        "Butter",
+        "Parmesan"
+      ],
+      "nutritional_profile": {
+        "calories": 230,
+        "protein": 5,
+        "carbs": 45,
+        "fat": 5
+      },
+      "calories": 230,
+      "protein": 5,
+      "carbs": 45,
+      "fat": 5,
+      "images": [
+        "https://images.weserv.nl/?url=www.sipandfeast.com/wp-content/uploads/2023/11/creamy-polenta-recipe-4.jpg&w=300"
+      ],
+      "price": 9,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 13,
+      "item": "Saltimbocca alla Romana",
+      "description": "Veal cutlets topped with prosciutto and sage, cooked in white wine.",
+      "major_ingredients": [
+        "Veal",
+        "Prosciutto",
+        "Sage",
+        "White wine",
+        "Butter"
+      ],
+      "nutritional_profile": {
+        "calories": 370,
+        "protein": 30,
+        "carbs": 4,
+        "fat": 26
+      },
+      "calories": 370,
+      "protein": 30,
+      "carbs": 4,
+      "fat": 26,
+      "images": [
+        "https://i0.wp.com/cookingitalians.com/wp-content/uploads/2024/11/Saltimbocca-alla-Romana.jpg?resize=300%2C171&ssl=1"
+      ],
+      "price": 18,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 14,
+      "item": "Gnocchi al Pesto",
+      "description": "Potato dumplings tossed in fresh basil pesto sauce.",
+      "major_ingredients": [
+        "Potatoes",
+        "Flour",
+        "Egg",
+        "Basil",
+        "Pine nuts",
+        "Parmesan"
+      ],
+      "nutritional_profile": {
+        "calories": 330,
+        "protein": 8,
+        "carbs": 55,
+        "fat": 10
+      },
+      "calories": 330,
+      "protein": 8,
+      "carbs": 55,
+      "fat": 10,
+      "images": [
+        "https://www.deliciousmagazine.co.uk/wp-content/uploads/2018/07/861060-1-eng-GB_gnocchi-al-pesto-300x375.jpg"
+      ],
+      "price": 13,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 15,
+      "item": "Panzanella",
+      "description": "Tuscan salad of soaked stale bread, tomatoes, onions, and basil.",
+      "major_ingredients": [
+        "Stale bread",
+        "Tomatoes",
+        "Onion",
+        "Basil",
+        "Olive oil"
+      ],
+      "nutritional_profile": {
+        "calories": 210,
+        "protein": 6,
+        "carbs": 32,
+        "fat": 7
+      },
+      "calories": 210,
+      "protein": 6,
+      "carbs": 32,
+      "fat": 7,
+      "images": [
+        "https://images.immediate.co.uk/production/volatile/sites/30/2020/08/panzanella-c393952.jpg?quality=90&webp=true&resize=300,273"
+      ],
+      "price": 10,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 16,
+      "item": "Caponata",
+      "description": "Sicilian eggplant stew with tomatoes, olives, capers, and celery.",
+      "major_ingredients": [
+        "Eggplant",
+        "Tomatoes",
+        "Olives",
+        "Capers",
+        "Celery"
+      ],
+      "nutritional_profile": {
+        "calories": 180,
+        "protein": 3,
+        "carbs": 20,
+        "fat": 10
+      },
+      "calories": 180,
+      "protein": 3,
+      "carbs": 20,
+      "fat": 10,
+      "images": [
+        "https://cookieandkate.com/images/2020/09/caponata-with-roasted-eggplant.jpg?w=300"
+      ],
+      "price": 11,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 17,
+      "item": "Bistecca alla Fiorentina",
+      "description": "Grilled T-bone steak, a Tuscan specialty, served rare.",
+      "major_ingredients": [
+        "T-bone steak",
+        "Olive oil",
+        "Rosemary",
+        "Salt",
+        "Pepper"
+      ],
+      "nutritional_profile": {
+        "calories": 690,
+        "protein": 56,
+        "carbs": 0,
+        "fat": 52
+      },
+      "calories": 690,
+      "protein": 56,
+      "carbs": 0,
+      "fat": 52,
+      "images": [
+        "https://www.billyparisi.com/wp-content/uploads/2018/12/bistecca-5.jpg?w=300"
+      ],
+      "price": 32,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 18,
+      "item": "Tagliatelle al Ragù",
+      "description": "Fresh pasta ribbons with classic Bolognese meat sauce.",
+      "major_ingredients": [
+        "Tagliatelle",
+        "Ground beef",
+        "Pork",
+        "Tomato",
+        "Carrot",
+        "Celery",
+        "Onion"
+      ],
+      "nutritional_profile": {
+        "calories": 470,
+        "protein": 22,
+        "carbs": 55,
+        "fat": 18
+      },
+      "calories": 470,
+      "protein": 22,
+      "carbs": 55,
+      "fat": 18,
+      "images": [
+        "https://thewanderlustkitchen.com/wp-content/uploads/2023/11/Tagliatelle-al-ragu-recipe-22-1200.jpg?w=300"
+      ],
+      "price": 15,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 19,
+      "item": "Calzone",
+      "description": "Folded pizza stuffed with cheese, meats, and vegetables.",
+      "major_ingredients": [
+        "Pizza dough",
+        "Mozzarella",
+        "Ricotta",
+        "Ham",
+        "Tomato sauce"
+      ],
+      "nutritional_profile": {
+        "calories": 510,
+        "protein": 20,
+        "carbs": 60,
+        "fat": 22
+      },
+      "calories": 510,
+      "protein": 20,
+      "carbs": 60,
+      "fat": 22,
+      "images": [
+        "https://imagesvc.meredithcorp.io/v3/mm/image?url=https%3A%2F%2Fstatic.onecms.io%2Fwp-content%2Fuploads%2Fsites%2F43%2F2023%2F01%2F31%2F18874-Real-Italian-Calzones-ddmfs-127-4x3-1.jpg&q=60&c=sc&poi=auto&orient=true&w=300"
+      ],
+      "price": 13,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 20,
+      "item": "Bruschetta",
+      "description": "Grilled bread topped with diced tomatoes, garlic, basil, and olive oil.",
+      "major_ingredients": [
+        "Bread",
+        "Tomatoes",
+        "Garlic",
+        "Basil",
+        "Olive oil"
+      ],
+      "nutritional_profile": {
+        "calories": 190,
+        "protein": 4,
+        "carbs": 25,
+        "fat": 7
+      },
+      "calories": 190,
+      "protein": 4,
+      "carbs": 25,
+      "fat": 7,
+      "images": [
+        "https://cookingwithcassandra.com/wp-content/uploads/2022/02/a-close-up-of-toasted-bread-with-bruschetta-toppings.jpg.webp?w=300"
+      ],
+      "price": 8,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 21,
+      "item": "Minestrone",
+      "description": "Hearty vegetable soup with beans, pasta, and seasonal vegetables.",
+      "major_ingredients": [
+        "Beans",
+        "Pasta",
+        "Carrots",
+        "Celery",
+        "Onion",
+        "Tomatoes"
+      ],
+      "nutritional_profile": {
+        "calories": 160,
+        "protein": 6,
+        "carbs": 28,
+        "fat": 3
+      },
+      "calories": 160,
+      "protein": 6,
+      "carbs": 28,
+      "fat": 3,
+      "images": [
+        "https://www.bytheforkful.com/wp-content/uploads/2024/10/8-IMG_2282-900x1200.jpg.webp?w=300"
+      ],
+      "price": 9,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 22,
+      "item": "Cannelloni",
+      "description": "Tube-shaped pasta filled with ricotta and spinach, baked with tomato sauce.",
+      "major_ingredients": [
+        "Cannelloni pasta",
+        "Ricotta",
+        "Spinach",
+        "Tomato sauce",
+        "Parmesan"
+      ],
+      "nutritional_profile": {
+        "calories": 340,
+        "protein": 14,
+        "carbs": 40,
+        "fat": 14
+      },
+      "calories": 340,
+      "protein": 14,
+      "carbs": 40,
+      "fat": 14,
+      "images": [
+        "https://img-global.cpcdn.com/recipes/6f9176fe97cf9d1d/1360x1928cq90/cannelloni-recipe-main-photo.webp?w=300"
+      ],
+      "price": 14,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 23,
+      "item": "Pasta e Fagioli",
+      "description": "Rustic soup of pasta and beans, flavored with herbs and vegetables.",
+      "major_ingredients": [
+        "Pasta",
+        "Cannellini beans",
+        "Tomatoes",
+        "Carrots",
+        "Celery",
+        "Onion"
+      ],
+      "nutritional_profile": {
+        "calories": 230,
+        "protein": 8,
+        "carbs": 40,
+        "fat": 4
+      },
+      "calories": 230,
+      "protein": 8,
+      "carbs": 40,
+      "fat": 4,
+      "images": [
+        "https://static01.nyt.com/images/2014/02/11/science/11recipehealth/11recipehealth-jumbo-v3.jpg?quality=75&auto=webp&w=300"
+      ],
+      "price": 10,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 24,
+      "item": "Cacio e Pepe",
+      "description": "Simple Roman pasta with Pecorino Romano cheese and black pepper.",
+      "major_ingredients": [
+        "Spaghetti",
+        "Pecorino Romano",
+        "Black pepper"
+      ],
+      "nutritional_profile": {
+        "calories": 390,
+        "protein": 13,
+        "carbs": 56,
+        "fat": 12
+      },
+      "calories": 390,
+      "protein": 13,
+      "carbs": 56,
+      "fat": 12,
+      "images": [
+        "https://media-cldnry.s-nbcnews.com/image/upload/w_300,f_avif,q_auto:eco,dpr_2/newscms/2022_13/1859297/cacio-e-pepe-mc-2x1-220331.jpg"
+      ],
+      "price": 12,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 25,
+      "item": "Carpaccio",
+      "description": "Thinly sliced raw beef, drizzled with olive oil and lemon, topped with Parmesan.",
+      "major_ingredients": [
+        "Beef",
+        "Olive oil",
+        "Lemon",
+        "Parmesan",
+        "Arugula"
+      ],
+      "nutritional_profile": {
+        "calories": 220,
+        "protein": 20,
+        "carbs": 2,
+        "fat": 15
+      },
+      "calories": 220,
+      "protein": 20,
+      "carbs": 2,
+      "fat": 15,
+      "images": [
+        "https://foodmymuse.com/wp-content/uploads/2024/03/carpaccio-scaled.jpg?w=300"
+      ],
+      "price": 16,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 26,
+      "item": "Supplì",
+      "description": "Roman fried rice balls with mozzarella center.",
+      "major_ingredients": [
+        "Rice",
+        "Mozzarella",
+        "Tomato sauce",
+        "Breadcrumbs"
+      ],
+      "nutritional_profile": {
+        "calories": 260,
+        "protein": 7,
+        "carbs": 34,
+        "fat": 10
+      },
+      "calories": 260,
+      "protein": 7,
+      "carbs": 34,
+      "fat": 10,
+      "images": [
+        "http://www.italiancookingtips.com/wp-content/uploads/2021/07/suppli-italiancookingtips-1.jpg?w=300"
+      ],
+      "price": 6,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 27,
+      "item": "Vitello Tonnato",
+      "description": "Cold sliced veal with creamy tuna-caper sauce.",
+      "major_ingredients": [
+        "Veal",
+        "Tuna",
+        "Mayonnaise",
+        "Capers",
+        "Lemon"
+      ],
+      "nutritional_profile": {
+        "calories": 340,
+        "protein": 24,
+        "carbs": 2,
+        "fat": 26
+      },
+      "calories": 340,
+      "protein": 24,
+      "carbs": 2,
+      "fat": 26,
+      "images": [
+        "https://i0.wp.com/www.cosiitaliano.com/wp-content/uploads/2015/02/Vitello-Tonnato-Enhanced-680-x-455-June-2016.jpg?w=300&ssl=1"
+      ],
+      "price": 17,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 28,
+      "item": "Ribollita",
+      "description": "Tuscan bread soup with beans, kale, and vegetables.",
+      "major_ingredients": [
+        "Stale bread",
+        "Cannellini beans",
+        "Kale",
+        "Carrots",
+        "Celery",
+        "Onion"
+      ],
+      "nutritional_profile": {
+        "calories": 200,
+        "protein": 7,
+        "carbs": 36,
+        "fat": 3
+      },
+      "calories": 200,
+      "protein": 7,
+      "carbs": 36,
+      "fat": 3,
+      "images": [
+        "https://static01.nyt.com/images/2014/02/19/dining/19JPFLEX1/19JPFLEX1-jumbo.jpg?quality=75&auto=webp&width=300"
+      ],
+      "price": 9,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 29,
+      "item": "Pasta Puttanesca",
+      "description": "Spaghetti with olives, capers, anchovies, garlic, and tomato sauce.",
+      "major_ingredients": [
+        "Spaghetti",
+        "Olives",
+        "Capers",
+        "Anchovies",
+        "Tomato sauce"
+      ],
+      "nutritional_profile": {
+        "calories": 370,
+        "protein": 11,
+        "carbs": 56,
+        "fat": 10
+      },
+      "calories": 370,
+      "protein": 11,
+      "carbs": 56,
+      "fat": 10,
+      "images": [
+        "https://assets.epicurious.com/photos/5789341bbf39bbd23d304793/1:1/w_300,c_limit/pasta-puttanesca.jpg"
+      ],
+      "price": 12,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 30,
+      "item": "Frittata",
+      "description": "Italian-style omelette with vegetables, cheese, and herbs.",
+      "major_ingredients": [
+        "Eggs",
+        "Cheese",
+        "Vegetables",
+        "Herbs"
+      ],
+      "nutritional_profile": {
+        "calories": 210,
+        "protein": 11,
+        "carbs": 5,
+        "fat": 15
+      },
+      "calories": 210,
+      "protein": 11,
+      "carbs": 5,
+      "fat": 15,
+      "images": [
+        "https://imagesvc.meredithcorp.io/v3/mm/image?url=https%3A%2F%2Fstatic.onecms.io%2Fwp-content%2Fuploads%2Fsites%2F43%2F2023%2F01%2F23%2F222584-bacon-cheese-frittata-4x3-0775.jpg&q=60&c=sc&poi=auto&orient=true&w=300"
+      ],
+      "price": 8,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 31,
+      "item": "Cotoletta alla Milanese",
+      "description": "Breaded and fried veal cutlet, Milanese style.",
+      "major_ingredients": [
+        "Veal cutlet",
+        "Breadcrumbs",
+        "Egg",
+        "Butter"
+      ],
+      "nutritional_profile": {
+        "calories": 410,
+        "protein": 28,
+        "carbs": 20,
+        "fat": 24
+      },
+      "calories": 410,
+      "protein": 28,
+      "carbs": 20,
+      "fat": 24,
+      "images": [
+        "https://www.sanpellegrino.com/sites/g/files/xknfdk1986/files/styles/recipe_desktop/public/veal-milanese.jpg.webp?itok=EIFho5Gg&width=300"
+      ],
+      "price": 19,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 32,
+      "item": "Pasta al Forno",
+      "description": "Baked pasta with tomato sauce, meat, and cheese.",
+      "major_ingredients": [
+        "Pasta",
+        "Tomato sauce",
+        "Ground beef",
+        "Mozzarella",
+        "Parmesan"
+      ],
+      "nutritional_profile": {
+        "calories": 420,
+        "protein": 16,
+        "carbs": 55,
+        "fat": 15
+      },
+      "calories": 420,
+      "protein": 16,
+      "carbs": 55,
+      "fat": 15,
+      "images": [
+        "https://www.sipandfeast.com/wp-content/uploads/2019/01/pasta-al-forno-recipe-6.jpg?w=300"
+      ],
+      "price": 13,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 33,
+      "item": "Insalata Caprese",
+      "description": "Fresh salad of mozzarella, tomatoes, basil, and olive oil.",
+      "major_ingredients": [
+        "Mozzarella",
+        "Tomatoes",
+        "Basil",
+        "Olive oil"
+      ],
+      "nutritional_profile": {
+        "calories": 210,
+        "protein": 10,
+        "carbs": 7,
+        "fat": 16
+      },
+      "calories": 210,
+      "protein": 10,
+      "carbs": 7,
+      "fat": 16,
+      "images": [
+        "https://images.prismic.io/eataly-us/f161512d-57c9-4a70-b9bc-c3f951b9a456_insalata-caprese-main.jpg?auto=compress,format&fit=max&w=300"
+      ],
+      "price": 11,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 34,
+      "item": "Tortellini in Brodo",
+      "description": "Stuffed pasta rings served in a savory broth.",
+      "major_ingredients": [
+        "Tortellini",
+        "Broth",
+        "Parmesan"
+      ],
+      "nutritional_profile": {
+        "calories": 320,
+        "protein": 14,
+        "carbs": 38,
+        "fat": 12
+      },
+      "calories": 320,
+      "protein": 14,
+      "carbs": 38,
+      "fat": 12,
+      "images": [
+        "https://media-cdn2.greatbritishchefs.com/media/pjmjxws2/img80313.whqc_300x200q90.webp"
+      ],
+      "price": 13,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 35,
+      "item": "Penne all'Arrabbiata",
+      "description": "Penne pasta in a spicy tomato and garlic sauce.",
+      "major_ingredients": [
+        "Penne",
+        "Tomato sauce",
+        "Garlic",
+        "Chili pepper",
+        "Olive oil"
+      ],
+      "nutritional_profile": {
+        "calories": 360,
+        "protein": 10,
+        "carbs": 60,
+        "fat": 8
+      },
+      "calories": 360,
+      "protein": 10,
+      "carbs": 60,
+      "fat": 8,
+      "images": [
+        "https://www.recipetineats.com/tachyon/2023/10/Penne-Arrabbiata-1.jpg?resize=300%2C375&zoom=0.72"
+      ],
+      "price": 11,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 36,
+      "item": "Zuppa di Pesce",
+      "description": "Italian seafood soup with tomatoes, garlic, and herbs.",
+      "major_ingredients": [
+        "Mixed seafood",
+        "Tomatoes",
+        "Garlic",
+        "Parsley",
+        "White wine"
+      ],
+      "nutritional_profile": {
+        "calories": 290,
+        "protein": 22,
+        "carbs": 12,
+        "fat": 14
+      },
+      "calories": 290,
+      "protein": 22,
+      "carbs": 12,
+      "fat": 14,
+      "images": [
+        "https://www.sipandfeast.com/wp-content/uploads/2021/12/zuppa-di-pesce-recipe-2-300x200.jpg"
+      ],
+      "price": 20,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 37,
+      "item": "Pasta al Limone",
+      "description": "Pasta with a creamy lemon sauce, Parmesan, and black pepper.",
+      "major_ingredients": [
+        "Pasta",
+        "Lemon",
+        "Cream",
+        "Parmesan",
+        "Black pepper"
+      ],
+      "nutritional_profile": {
+        "calories": 350,
+        "protein": 10,
+        "carbs": 55,
+        "fat": 10
+      },
+      "calories": 350,
+      "protein": 10,
+      "carbs": 55,
+      "fat": 10,
+      "images": [
+        "https://www.sipandfeast.com/wp-content/uploads/2021/06/linguine-al-limone-recipe-4.jpg"
+      ],
+      "price": 12,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 38,
+      "item": "Pollo alla Cacciatora",
+      "description": "Hunter-style chicken braised with tomatoes, olives, and herbs.",
+      "major_ingredients": [
+        "Chicken",
+        "Tomatoes",
+        "Olives",
+        "Onion",
+        "Rosemary"
+      ],
+      "nutritional_profile": {
+        "calories": 380,
+        "protein": 28,
+        "carbs": 10,
+        "fat": 22
+      },
+      "calories": 380,
+      "protein": 28,
+      "carbs": 10,
+      "fat": 22,
+      "images": [
+        "https://media-cdn2.greatbritishchefs.com/media/qvfpjpee/img60792.whqc_1800x1200q90fpt729fpl364.webp"
+      ],
+      "price": 15,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 39,
+      "item": "Pasta alla Gricia",
+      "description": "Roman pasta with guanciale, Pecorino Romano, and black pepper.",
+      "major_ingredients": [
+        "Pasta",
+        "Guanciale",
+        "Pecorino Romano",
+        "Black pepper"
+      ],
+      "nutritional_profile": {
+        "calories": 420,
+        "protein": 15,
+        "carbs": 55,
+        "fat": 15
+      },
+      "calories": 420,
+      "protein": 15,
+      "carbs": 55,
+      "fat": 15,
+      "images": [
+        "https://b3067249.smushcdn.com/3067249/wp-content/uploads/2021/11/Pasta-alla-Gricia-300x169.jpg?lossy=0&strip=1&webp=1"
+      ],
+      "price": 13,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 40,
+      "item": "Trofie al Pesto",
+      "description": "Short, twisted pasta from Liguria served with basil pesto.",
+      "major_ingredients": [
+        "Trofie pasta",
+        "Basil",
+        "Pine nuts",
+        "Parmesan",
+        "Olive oil"
+      ],
+      "nutritional_profile": {
+        "calories": 340,
+        "protein": 8,
+        "carbs": 55,
+        "fat": 10
+      },
+      "calories": 340,
+      "protein": 8,
+      "carbs": 55,
+      "fat": 10,
+      "images": [
+        "https://images.prismic.io/eataly-us/b5d872a2-f10e-4236-aec0-2cdd1fd5a6aa_trofie-al-pesto.jpg?auto=compress,format&rect=0,87,750,400&w=300&h=160"
+      ],
+      "price": 13,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 41,
+      "item": "Pasta alla Amatriciana",
+      "description": "Pasta with tomato sauce, guanciale, Pecorino Romano, and chili.",
+      "major_ingredients": [
+        "Pasta",
+        "Guanciale",
+        "Tomato sauce",
+        "Pecorino Romano",
+        "Chili pepper"
+      ],
+      "nutritional_profile": {
+        "calories": 390,
+        "protein": 14,
+        "carbs": 55,
+        "fat": 12
+      },
+      "calories": 390,
+      "protein": 14,
+      "carbs": 55,
+      "fat": 12,
+      "images": [
+        "https://assets.bonappetit.com/photos/6631642a768e98647bcb9e34/1:1/w_1920,c_limit/amatriciana_RECIPE_041624_0739_VOG_final.jpg"
+      ],
+      "price": 13,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 42,
+      "item": "Pizza Quattro Stagioni",
+      "description": "Pizza divided into four sections, each with different toppings representing the seasons.",
+      "major_ingredients": [
+        "Pizza dough",
+        "Tomato sauce",
+        "Mozzarella",
+        "Artichokes",
+        "Ham",
+        "Mushrooms",
+        "Olives"
+      ],
+      "nutritional_profile": {
+        "calories": 320,
+        "protein": 14,
+        "carbs": 36,
+        "fat": 14
+      },
+      "calories": 320,
+      "protein": 14,
+      "carbs": 36,
+      "fat": 14,
+      "images": [
+        "https://www.insidetherustickitchen.com/wp-content/uploads/2017/08/quattro-stagioni-pizza-2-300x450-inside-the-rustic-kitchen.jpg"
+      ],
+      "price": 15,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 43,
+      "item": "Pasta al Nero di Seppia",
+      "description": "Pasta with cuttlefish ink, garlic, and olive oil.",
+      "major_ingredients": [
+        "Pasta",
+        "Cuttlefish ink",
+        "Garlic",
+        "Olive oil"
+      ],
+      "nutritional_profile": {
+        "calories": 350,
+        "protein": 12,
+        "carbs": 55,
+        "fat": 8
+      },
+      "calories": 350,
+      "protein": 12,
+      "carbs": 55,
+      "fat": 8,
+      "images": [
+        "https://images.ctfassets.net/0e6jqcgsrcye/4Si0hXDn7UiY0JscjPregp/616e40c1261964052eb3956b4ca1ab2b/pastanero_thumbnail.jpg"
+      ],
+      "price": 16,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 44,
+      "item": "Polpette al Sugo",
+      "description": "Italian meatballs in a rich tomato sauce.",
+      "major_ingredients": [
+        "Ground beef",
+        "Breadcrumbs",
+        "Egg",
+        "Tomato sauce",
+        "Parmesan"
+      ],
+      "nutritional_profile": {
+        "calories": 320,
+        "protein": 18,
+        "carbs": 15,
+        "fat": 18
+      },
+      "calories": 320,
+      "protein": 18,
+      "carbs": 15,
+      "fat": 18,
+      "images": [
+        "https://cookingmydreams.com/wp-content/uploads/2021/09/Polpette-al-Sugo-8.jpg?w=300"
+      ],
+      "price": 12,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 45,
+      "item": "Pasta e Ceci",
+      "description": "Hearty soup of pasta and chickpeas, flavored with rosemary.",
+      "major_ingredients": [
+        "Pasta",
+        "Chickpeas",
+        "Tomatoes",
+        "Rosemary",
+        "Garlic"
+      ],
+      "nutritional_profile": {
+        "calories": 250,
+        "protein": 9,
+        "carbs": 42,
+        "fat": 5
+      },
+      "calories": 250,
+      "protein": 9,
+      "carbs": 42,
+      "fat": 5,
+      "images": [
+        "https://dishingouthealth.com/wp-content/uploads/2021/10/PastaeCeci_Styled1.jpg"
+      ],
+      "price": 10,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 46,
+      "item": "Pizza Capricciosa",
+      "description": "Pizza topped with ham, mushrooms, artichokes, and olives.",
+      "major_ingredients": [
+        "Pizza dough",
+        "Tomato sauce",
+        "Mozzarella",
+        "Ham",
+        "Mushrooms",
+        "Artichokes",
+        "Olives"
+      ],
+      "nutritional_profile": {
+        "calories": 330,
+        "protein": 13,
+        "carbs": 37,
+        "fat": 14
+      },
+      "calories": 330,
+      "protein": 13,
+      "carbs": 37,
+      "fat": 14,
+      "images": [
+        "https://www.giallozafferano.com/images/293-29343/pizza-capricciosa_1200x800.jpg"
+      ],
+      "price": 15,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 47,
+      "item": "Salsiccia e Friarielli",
+      "description": "Sautéed Italian sausage with bitter broccoli rabe.",
+      "major_ingredients": [
+        "Sausage",
+        "Broccoli rabe",
+        "Garlic",
+        "Olive oil"
+      ],
+      "nutritional_profile": {
+        "calories": 410,
+        "protein": 20,
+        "carbs": 8,
+        "fat": 34
+      },
+      "calories": 410,
+      "protein": 20,
+      "carbs": 8,
+      "fat": 34,
+      "images": [
+        "https://i0.wp.com/cookingitalians.com/wp-content/uploads/2024/11/a-photo-of-a-vibrant-serving-of-salsicci_oyGhmdCYSSKquxR52tHL8g_lYC86-mmTGuTAT0jvlmMDg.png?w=300&ssl=1"
+      ],
+      "price": 13,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 48,
+      "item": "Pasta alla Sorrentina",
+      "description": "Baked gnocchi with tomato sauce and mozzarella.",
+      "major_ingredients": [
+        "Gnocchi",
+        "Tomato sauce",
+        "Mozzarella",
+        "Basil"
+      ],
+      "nutritional_profile": {
+        "calories": 360,
+        "protein": 10,
+        "carbs": 56,
+        "fat": 10
+      },
+      "calories": 360,
+      "protein": 10,
+      "carbs": 56,
+      "fat": 10,
+      "images": [
+        "https://media-cdn2.greatbritishchefs.com/media/cvhbb04y/img77087.whqc_300x200q90.webp"
+      ],
+      "price": 12,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 49,
+      "item": "Pasta alla Zozzona",
+      "description": "Roman pasta with sausage, pancetta, tomato, and Pecorino cheese.",
+      "major_ingredients": [
+        "Pasta",
+        "Sausage",
+        "Pancetta",
+        "Tomato sauce",
+        "Pecorino Romano"
+      ],
+      "nutritional_profile": {
+        "calories": 430,
+        "protein": 18,
+        "carbs": 55,
+        "fat": 16
+      },
+      "calories": 430,
+      "protein": 18,
+      "carbs": 55,
+      "fat": 16,
+      "images": [
+        "https://cdn.apartmenttherapy.info/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_1220,h_915/k%2FPhoto%2FRecipes%2F2024-10-pasta-alla-zozzona%2Fpasta-alla-zozzona-206"
+      ],
+      "price": 14,
+      "cuisine_type": "Italian"
+    },
+    {
+      "item_id": 50,
+      "item": "Cassata Siciliana",
+      "description": "Traditional Sicilian cake with ricotta, candied fruit, and marzipan.",
+      "major_ingredients": [
+        "Ricotta",
+        "Sponge cake",
+        "Candied fruit",
+        "Marzipan",
+        "Chocolate"
+      ],
+      "nutritional_profile": {
+        "calories": 370,
+        "protein": 8,
+        "carbs": 60,
+        "fat": 12
+      },
+      "calories": 370,
+      "protein": 8,
+      "carbs": 60,
+      "fat": 12,
+      "images": [
+        "https://cdn.sprinklebakes.com/media/2021/04/Mini2BCassata2BSiciliana2BCakes.jpg"
+      ],
+      "price": 9,
+      "cuisine_type": "Italian"
+    }
+  ]
