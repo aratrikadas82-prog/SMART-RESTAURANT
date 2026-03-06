@@ -1,363 +1,362 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Navigation */
+.navbar {
+  background: linear-gradient(135deg, #1f2937 0%, #374151 100%);
+  padding: 1rem 0;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo h2 {
+  color: #F59E0B;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+  color: #F59E0B;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #FEF3C7 0%, #FDE68A 100%);
+  padding: 120px 20px 80px;
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero-content {
+  flex: 1;
+  padding-right: 2rem;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #1F2937;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.hero-content p {
+  font-size: 1.3rem;
+  color: #6B7280;
+  margin-bottom: 2rem;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-primary, .btn-secondary {
+  padding: 14px 28px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: #D97706;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #B45309;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #D97706;
+  border: 2px solid #D97706;
+}
+
+.btn-secondary:hover {
+  background: #D97706;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.food-showcase {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.food-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1F2937;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.food-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Features Section */
+.features {
+  padding: 80px 20px;
+  background: #F9FAFB;
+}
+
+.features h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #1F2937;
+  margin-bottom: 3rem;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.feature-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.feature-card h3 {
+  font-size: 1.5rem;
+  color: #1F2937;
+  margin-bottom: 1rem;
+}
+
+.feature-card p {
+  color: #6B7280;
+  line-height: 1.6;
+}
+
+/* Menu Preview */
+.menu-preview {
+  padding: 80px 20px;
+  background: white;
+}
+
+.menu-preview h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #1F2937;
+  margin-bottom: 3rem;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.menu-item {
+  background: #F9FAFB;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.menu-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.menu-image {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.menu-item h3 {
+  font-size: 1.3rem;
+  color: #1F2937;
+  margin-bottom: 0.5rem;
+}
+
+.menu-item p {
+  color: #6B7280;
+  margin-bottom: 1rem;
+}
+
+.price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #D97706;
+}
+
+/* Call to Action */
+.cta-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #D97706 0%, #B45309 100%);
+  color: white;
+  text-align: center;
+}
+
+.cta-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.cta-section p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.cta-highlight {
+  background: rgba(255,255,255,0.1);
+  padding: 2rem;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+.cta-arrow {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 1rem;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
   }
-  
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-    line-height: 1.6;
-    color: #333;
+  40% {
+    transform: translateY(-10px);
   }
-  
-  .container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 20px;
+  60% {
+    transform: translateY(-5px);
   }
-  
-  /* Navigation */
-  .navbar {
-    background: linear-gradient(135deg, #1f2937 0%, #374151 100%);
-    padding: 1rem 0;
-    position: fixed;
-    top: 0;
-    width: 100%;
-    z-index: 1000;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-  }
-  
-  .nav-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-  }
-  
-  .nav-logo h2 {
-    color: #F59E0B;
-    font-size: 1.8rem;
-    font-weight: 700;
-  }
-  
-  .nav-menu {
-    display: flex;
-    list-style: none;
-    gap: 2rem;
-  }
-  
-  .nav-menu a {
-    color: white;
-    text-decoration: none;
-    font-weight: 500;
-    transition: color 0.3s ease;
-  }
-  
-  .nav-menu a:hover {
-    color: #F59E0B;
-  }
-  
-  /* Hero Section */
+}
+
+/* Footer */
+.footer {
+  background: #1F2937;
+  color: white;
+  padding: 3rem 20px 2rem;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.footer-section h3, .footer-section h4 {
+  margin-bottom: 1rem;
+  color: #F59E0B;
+}
+
+.footer-section p {
+  margin-bottom: 0.5rem;
+  opacity: 0.8;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
   .hero {
-    background: linear-gradient(135deg, #FEF3C7 0%, #FDE68A 100%);
-    padding: 120px 20px 80px;
-    display: flex;
-    align-items: center;
-    min-height: 100vh;
-    max-width: 1200px;
-    margin: 0 auto;
+    flex-direction: column;
+    text-align: center;
+    padding: 100px 20px 60px;
   }
-  
+
   .hero-content {
-    flex: 1;
-    padding-right: 2rem;
+    padding-right: 0;
+    margin-bottom: 2rem;
   }
-  
+
   .hero-content h1 {
-    font-size: 3.5rem;
-    font-weight: 800;
-    color: #1F2937;
-    margin-bottom: 1rem;
-    line-height: 1.2;
+    font-size: 2.5rem;
   }
-  
-  .hero-content p {
-    font-size: 1.3rem;
-    color: #6B7280;
-    margin-bottom: 2rem;
+
+  .nav-menu {
+    display: none;
   }
-  
+
   .hero-buttons {
-    display: flex;
-    gap: 1rem;
-  }
-  
-  .btn-primary, .btn-secondary {
-    padding: 14px 28px;
-    border: none;
-    border-radius: 8px;
-    font-size: 1rem;
-    font-weight: 600;
-    cursor: pointer;
-    transition: all 0.3s ease;
-  }
-  
-  .btn-primary {
-    background: #D97706;
-    color: white;
-  }
-  
-  .btn-primary:hover {
-    background: #B45309;
-    transform: translateY(-2px);
-  }
-  
-  .btn-secondary {
-    background: transparent;
-    color: #D97706;
-    border: 2px solid #D97706;
-  }
-  
-  .btn-secondary:hover {
-    background: #D97706;
-    color: white;
-    transform: translateY(-2px);
-  }
-  
-  .hero-image {
-    flex: 1;
-    display: flex;
     justify-content: center;
-    align-items: center;
   }
-  
-  .food-showcase {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1rem;
-  }
-  
-  .food-card {
-    background: white;
-    padding: 2rem;
-    border-radius: 12px;
-    text-align: center;
-    font-size: 1.2rem;
-    font-weight: 600;
-    color: #1F2937;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
-    transition: transform 0.3s ease;
-  }
-  
-  .food-card:hover {
-    transform: translateY(-5px);
-  }
-  
-  /* Features Section */
-  .features {
-    padding: 80px 20px;
-    background: #F9FAFB;
-  }
-  
-  .features h2 {
-    text-align: center;
-    font-size: 2.5rem;
-    color: #1F2937;
-    margin-bottom: 3rem;
-  }
-  
-  .features-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 2rem;
-  }
-  
-  .feature-card {
-    background: white;
-    padding: 2rem;
-    border-radius: 12px;
-    text-align: center;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
-    transition: transform 0.3s ease;
-  }
-  
-  .feature-card:hover {
-    transform: translateY(-5px);
-  }
-  
-  .feature-icon {
-    font-size: 3rem;
-    margin-bottom: 1rem;
-  }
-  
-  .feature-card h3 {
-    font-size: 1.5rem;
-    color: #1F2937;
-    margin-bottom: 1rem;
-  }
-  
-  .feature-card p {
-    color: #6B7280;
-    line-height: 1.6;
-  }
-  
-  /* Menu Preview */
-  .menu-preview {
-    padding: 80px 20px;
-    background: white;
-  }
-  
-  .menu-preview h2 {
-    text-align: center;
-    font-size: 2.5rem;
-    color: #1F2937;
-    margin-bottom: 3rem;
-  }
-  
-  .menu-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 2rem;
-  }
-  
-  .menu-item {
-    background: #F9FAFB;
-    border-radius: 12px;
-    padding: 1.5rem;
-    text-align: center;
-    transition: transform 0.3s ease;
-  }
-  
-  .menu-item:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
-  }
-  
-  .menu-image {
-    font-size: 4rem;
-    margin-bottom: 1rem;
-  }
-  
-  .menu-item h3 {
-    font-size: 1.3rem;
-    color: #1F2937;
-    margin-bottom: 0.5rem;
-  }
-  
-  .menu-item p {
-    color: #6B7280;
-    margin-bottom: 1rem;
-  }
-  
-  .price {
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: #D97706;
-  }
-  
-  /* Call to Action */
-  .cta-section {
-    padding: 80px 20px;
-    background: linear-gradient(135deg, #D97706 0%, #B45309 100%);
-    color: white;
-    text-align: center;
-  }
-  
-  .cta-section h2 {
-    font-size: 2.5rem;
-    margin-bottom: 1rem;
-  }
-  
-  .cta-section p {
-    font-size: 1.2rem;
-    margin-bottom: 2rem;
-    opacity: 0.9;
-  }
-  
-  .cta-highlight {
-    background: rgba(255,255,255,0.1);
-    padding: 2rem;
-    border-radius: 12px;
-    display: inline-block;
-  }
-  
-  .cta-arrow {
-    font-size: 2rem;
-    display: block;
-    margin-bottom: 1rem;
-    animation: bounce 2s infinite;
-  }
-  
-  @keyframes bounce {
-    0%, 20%, 50%, 80%, 100% {
-      transform: translateY(0);
-    }
-    40% {
-      transform: translateY(-10px);
-    }
-    60% {
-      transform: translateY(-5px);
-    }
-  }
-  
-  /* Footer */
-  .footer {
-    background: #1F2937;
-    color: white;
-    padding: 3rem 20px 2rem;
-  }
-  
-  .footer-content {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 2rem;
-  }
-  
-  .footer-section h3, .footer-section h4 {
-    margin-bottom: 1rem;
-    color: #F59E0B;
-  }
-  
-  .footer-section p {
-    margin-bottom: 0.5rem;
-    opacity: 0.8;
-  }
-  
-  /* Responsive Design */
-  @media (max-width: 768px) {
-    .hero {
-      flex-direction: column;
-      text-align: center;
-      padding: 100px 20px 60px;
-    }
-  
-    .hero-content {
-      padding-right: 0;
-      margin-bottom: 2rem;
-    }
-  
-    .hero-content h1 {
-      font-size: 2.5rem;
-    }
-  
-    .nav-menu {
-      display: none;
-    }
-  
-    .hero-buttons {
-      justify-content: center;
-    }
-  }
-  
-  /* Smooth scrolling */
-  html {
-    scroll-behavior: smooth;
-  }
-  
-  /* Add some spacing for fixed navbar */
-  section {
-    scroll-margin-top: 80px;
-  }
-  
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Add some spacing for fixed navbar */
+section {
+  scroll-margin-top: 80px;
+}

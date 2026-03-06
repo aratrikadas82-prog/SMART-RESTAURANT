@@ -10,7 +10,7 @@ function App() {
       
       {/* Chat Widget */}
       <RestaurantChatWidget 
-        apiEndpoint="http://3.87.143.73/api/chat"
+        apiEndpoint="http://3.87.143.73:8000/api/chat"
         primaryColor="#D97706"
         position="bottom-right"
       />

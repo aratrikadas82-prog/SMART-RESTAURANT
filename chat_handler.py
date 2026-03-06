@@ -18,13 +18,7 @@ CORS(app)
 # Session storage
 SESSIONS = {}
 
-DB_PARAMS = {
-    "host": "localhost",
-    "port": 5432,
-    "database": "restaurant_ai",
-    "user": "postgres",
-    "password": "Souvik2807!"
-}
+DB_PARAMS = "postgresql://neondb_owner:npg_H3wjAGFkDi4L@ep-misty-voice-a5xejyw3-pooler.us-east-2.aws.neon.tech/restaurant_ai?sslmode=require"
 
 def get_embedding(text):
     response = openai.embeddings.create(
@@ -242,7 +236,7 @@ def new_session():
 def recommend_dishes(user_query):
     user_embedding = get_embedding(user_query)
     try:
-        conn = psycopg2.connect(**DB_PARAMS)
+        conn = psycopg2.connect(DB_PARAMS)
         cur = conn.cursor()
         cur.execute("SELECT id, embedding FROM dishes WHERE embedding IS NOT NULL;")
         similarities = []
@@ -302,7 +296,7 @@ def get_llm_recommendation(user_query, context_text):
 
 def find_available_table(booking_date, booking_time, party_size):
     try:
-        conn = psycopg2.connect(**DB_PARAMS)
+        conn = psycopg2.connect(DB_PARAMS)
         cur = conn.cursor()
         query = """
             SELECT t.table_id FROM restaurant_tables t
@@ -321,7 +315,7 @@ def find_available_table(booking_date, booking_time, party_size):
 
 def create_booking(details, table_id):
     try:
-        conn = psycopg2.connect(**DB_PARAMS)
+        conn = psycopg2.connect(DB_PARAMS)
         cur = conn.cursor()
         insert_query = """
             INSERT INTO bookings (customer_name, booking_date, booking_time, party_size, table_id, status)
